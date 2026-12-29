@@ -1,8 +1,10 @@
 # Priority Slots - Tidy Inventory
 
+![Priority Slots - Tidy Inventory](images/title.jpg)
+
 A mod for **Don't Starve Together** and single-player **Don't Starve**. Bind an item to a slot once, and it keeps coming back there: when you pick it up, craft it, swap tools or take your armor off.
 
-![Every item returns to its own slot](images/1_every_item.jpg)
+![Picking items up with and without the mod](steam/pickup.gif)
 
 [Watch the video](https://youtu.be/AZ9D-GRiOcQ)
 
